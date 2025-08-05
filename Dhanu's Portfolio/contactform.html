@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <fieldset>
+    <legend>Contact Form</legend>
+    <form action="index.html" method="get">
+        <!--Contact Form -->
+        <label for="Username">Name:</label>
+        <input type="text" id="Username" name="Username" required>  
+        <br><br>
+        <!--Email Validation-->
+        <label for="Email">Email:</label>  
+        <input type="email" id="Email" name="Email" required>  
+        <br><br>
+        <!--Password Validation-->
+        <label for = "password">Password:</label>
+        <input type="password" id="password" name="password" required pattern="[A-Za-z0-9]{8,}">
+        <br><br>
+        <!--Confirm Password Validation-->
+        <label for="confirm_password">Confirm Password:</label>
+        <input type="password" id="confirm_password" name="confirm_password" required pattern="[A-Za-z0-9]{8,}" oninput="this.setCustomValidity(this.value !== document.getElementById('password').value ? 'Passwords do not match' : '')">
+        <br><br>
+        <!-- Age Validation-->
+         <label for="age">Age:</label>
+        <input type="number" id="age" name="age" min="10" max="80" required>
+        <br><br>
+        <!--Phone Number Validation-->
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" required>
+        <br><br>
+<!-- Submit Button -->
+<button type="submit">Sign Up</button>
+</fieldset>
+    </form>
+    <br>
+
+
+</body>
+</html>
